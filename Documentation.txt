@@ -1,0 +1,11 @@
+Think of the Hugging Face pipeline as a "smart wrapper." Normally, to use a model, you have to do several steps:
+
+   1. Tokenize: Convert the user's text (like "Hello") into a list of numbers (tokens) the model understands.
+
+   2.Inference: Pass those numbers through the model to get a numerical output.
+
+   3.Decode: Convert that numerical output back into a human-readable text reply.
+
+   The pipeline function bundles all three of these complex steps into a single, easy-to-use object. We just tell it what task we want to do and which model to use, and it handles the rest. For our model_loader.py file, this is perfect.
+
+   The task we need is "text-generation". Now we just need to pick a model. As you wanted, we'll pick a small one that runs on a CPU. A great choice for this is Microsoft's "DialoGPT-small". It's specifically designed for conversation.
